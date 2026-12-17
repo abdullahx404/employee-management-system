@@ -6,7 +6,7 @@ import java.util.Objects;
 
 public class Employee {
     private static final BigDecimal BONUS_THRESHOLD = new BigDecimal("100000");
-    private static final BigDecimal LOWER_BONUS_RATE = new BigDecimal("0.05");
+    private static final BigDecimal LOWER_BONUS_RATE = new BigDecimal("0.10");
     private static final BigDecimal HIGHER_BONUS_RATE = new BigDecimal("0.15");
 
     private final String name;
